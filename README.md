@@ -74,6 +74,21 @@ npx skills add rhino-ty/review-myblog-converter
 > npx skills add rhino-ty/polymedia-review-skill
 > ```
 
+## 내 톤으로 바꾸기 (Make it yours)
+
+**설치 직후 한 번 해야 한다.** [`ref/myblog-tone.md`](ref/myblog-tone.md) 는 이 저장소 작성자 한 사람의 블로그 톤을 담은 *예시*다. 바꾸지 않으면 누가 쓰든 작성자의 말투(후루꾸식 셀프디스 · 깐족, "미쳤다" 류 감탄, 작성자 시그니처 어휘)로 변환된다.
+
+1. 설치된 `ref/myblog-tone.md` 를 연다
+   - 전역 설치(`-g`): `~/.claude/skills/review-myblog-converter/ref/myblog-tone.md`
+   - 프로젝트 설치: `.claude/skills/review-myblog-converter/ref/myblog-tone.md`
+   - 다른 에이전트에 설치했다면 그 에이전트의 skills 폴더 아래 같은 상대 경로
+2. 내가 발행한 블로그 글 2~3편을 에이전트에게 주고 이렇게 요청한다:
+   "이 글들을 보고 `ref/myblog-tone.md` 를 내 블로그 톤으로 다시 써줘. 절 구성은 그대로 두고 내용만 바꿔줘"
+3. 결과를 읽고 고친다. 특히 **근본 기준 · 살릴 것 · 뺄 것 · 시그니처 어휘** 는 직접 확인한다 (에이전트가 없는 말버릇을 지어낼 수 있다)
+4. 맨 위 「이 파일은 예시다」 안내문을 지운다. 안내문이 남아 있으면 스킬이 변환 전에 톤 파일을 바꿀지 다시 묻는다
+
+> 다시 설치하거나 업데이트하면 고친 파일이 덮어써질 수 있다. 내 톤 파일은 따로 사본을 둘 것.
+
 ## 사용 흐름
 
 ```
@@ -121,6 +136,8 @@ Step 5: 이미지 자리 + 추신
 - SEO 목적의 대량 블로그 글 생성
 
 ## 톤 핵심 규칙
+
+> 아래는 예시 톤(저장소 작성자)의 규칙이다. 내 톤은 [내 톤으로 바꾸기](#내-톤으로-바꾸기-make-it-yours) 참고.
 
 ✅ **살릴 것**
 
