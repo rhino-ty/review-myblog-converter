@@ -159,8 +159,10 @@ Step 5: 이미지 자리 + 추신
 
 문체 모방 + 톤 변환은 강한 추론을 요구한다.
 
-- ✅ 권장: Claude Opus 4.6 / Gemini 2.5 Pro / GPT-o3
+- ✅ 권장: 쓸 수 있는 가장 강한 모델 (the most capable model you have, e.g. Claude Opus)
 - ❌ 비권장: Haiku, Flash, mini 등 경량 모델
+
+Last verified: 2026-12
 
 ## 라이센스
 
