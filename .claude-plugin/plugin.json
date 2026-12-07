@@ -1,0 +1,20 @@
+{
+  "name": "review-myblog-converter",
+  "version": "1.0.0",
+  "description": "Convert Obsidian review notes into your own blog tone for Naver Blog, Tistory or Velog.",
+  "author": {
+    "name": "Taeyeon Yoon",
+    "url": "https://github.com/rhino-ty"
+  },
+  "homepage": "https://github.com/rhino-ty/review-myblog-converter",
+  "repository": "https://github.com/rhino-ty/review-myblog-converter",
+  "license": "MIT",
+  "keywords": [
+    "blog",
+    "review",
+    "tone"
+  ],
+  "skills": [
+    "./"
+  ]
+}

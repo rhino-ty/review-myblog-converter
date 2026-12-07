@@ -12,6 +12,8 @@ see `git log` for that history.
 
 ### Added
 
+- `.claude-plugin/plugin.json`, so the skill installs as a Claude Code plugin from the `rhino-ty/skills` marketplace.
+
 - README "내 톤으로 바꾸기 (Make it yours)" section: where the installed tone file lives for `-g` and project installs, a prompt to rebuild it from 2-3 of your own posts, and a warning that reinstalling may overwrite it
 - Header note in `ref/myblog-tone.md` marking it as the author's example tone; the agent asks once before converting while the note is still there
 - `metadata.version` in the SKILL.md frontmatter
