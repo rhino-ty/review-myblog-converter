@@ -60,12 +60,12 @@ review-myblog-converter/
 ## 설치
 
 ```bash
-npx skills add rhino-ty/review-myblog-converter
+npx skills add rhino-ty/review-myblog-converter -g   # all projects (~/.claude/skills)
+npx skills add rhino-ty/review-myblog-converter      # this project only (.claude/skills)
 ```
 
-[vercel-labs/skills](https://github.com/vercel-labs/skills) CLI가 GitHub 레포에서 직접 SKILL.md를 가져와 Claude Code, Cursor, Codex 등 지원 에이전트에 설치한다. 옵션:
+[vercel-labs/skills](https://github.com/vercel-labs/skills) CLI가 GitHub 레포에서 직접 SKILL.md를 가져와 Claude Code, Cursor, Codex 등 지원 에이전트에 설치한다. 그 밖의 옵션:
 
-- `-g` / `--global` — 사용자 단위로 전역 설치 (모든 프로젝트에서 사용)
 - `-a <agent>` — 특정 에이전트에만 설치 (예: `claude-code`)
 - `--all` — 자동 확인 + 모든 에이전트에 설치
 
