@@ -18,6 +18,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - SKILL.md points to `examples/kcd2-conversion-example.md`, which nothing referenced before
 - An output section: U+200B spacer lines (markdown collapses repeated blank lines), Naver pasting, the `\+` escape
 - A rule against inventing facts the note does not contain
+- Step 3 maps the optional `## 재평가 (YYYY-MM-DD)` section that polymedia-review-skill 1.1.0 appends to re-rated notes
 
 ### Removed
 
