@@ -29,6 +29,9 @@ description: >
   (이 스킬은 사용자 본인의 블로그 톤 전용),
   영어/일본어 등 한국어 외 언어로의 변환,
   SEO 목적의 대량 글 생성, 작품 정보 단독 조회.
+metadata:
+  author: rhino-ty
+  version: "1.0.0"
 ---
 
 # Review-MyBlog-Converter

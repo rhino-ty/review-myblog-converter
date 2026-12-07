@@ -1,0 +1,25 @@
+# Changelog
+
+All notable changes to this skill are documented here.
+The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
+and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+
+## [1.0.0] - 2026-12-07
+
+First versioned release. Development from 2026-04-28 to 2026-06-05 (five-step conversion
+workflow, tone guide, platform tuning, input note-system generalization) was unversioned;
+see `git log` for that history.
+
+### Added
+
+- README "내 톤으로 바꾸기 (Make it yours)" section: where the installed tone file lives for `-g` and project installs, a prompt to rebuild it from 2-3 of your own posts, and a warning that reinstalling may overwrite it
+- Header note in `ref/myblog-tone.md` marking it as the author's example tone; the agent asks once before converting while the note is still there
+- `metadata.version` in the SKILL.md frontmatter
+
+### Changed
+
+- Model recommendation now names a tier ("the most capable model you have, e.g. Claude Opus") instead of pinned versions, with "Last verified: 2026-12"
+- README install section lists both `-g` (all projects) and project-scope commands
+- LICENSE copyright holder is now "Taeyeon Yoon (rhino-ty)"
+
+[1.0.0]: https://github.com/rhino-ty/review-myblog-converter/compare/8483b2c...HEAD
