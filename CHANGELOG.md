@@ -4,6 +4,31 @@ All notable changes to this skill are documented here.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.1.0] - 2026-12-07
+
+### Changed
+
+- `ref/myblog-tone.md` now owns every tone rule. SKILL.md no longer repeats the author's rules (em dash, italics, "결" limit, ㅈㄴ, `+` postscripts), so a rewritten tone file takes effect; where the tone file differs from the default title, structure or ending, the tone file wins
+- Step 3 maps the sections polymedia-review-skill notes have today (한 줄 요약, 총평, the per-medium analysis sections) and names both score scales (games 5D out of 5, other media 4D out of 10). "함께 X" handling is kept for older notes
+- The trigger description requires a note or memo to convert; blog posts written from scratch, including tech posts, are out of scope
+- The Naver section of the tone file says the editor does not parse markdown (copy from a rendered preview)
+
+### Added
+
+- SKILL.md points to `examples/kcd2-conversion-example.md`, which nothing referenced before
+- An output section: U+200B spacer lines (markdown collapses repeated blank lines), Naver pasting, the `\+` escape
+- A rule against inventing facts the note does not contain
+
+### Removed
+
+- The "1/3~2/5 of the note" length ratio; the shipped example is about 80% of its source note
+- The model-choice, tone-guide pointer and trigger-list sections of SKILL.md (README keeps the model advice)
+- Reusing the Obsidian `sticker:` emoji, which the tone file's emoji rule forbids
+
+### Fixed
+
+- Body italics in the KCD2 example, which broke the example's own tone rule
+
 ## [1.0.0] - 2026-12-07
 
 First versioned release. Development from 2026-04-28 to 2026-06-05 (five-step conversion
@@ -24,4 +49,5 @@ see `git log` for that history.
 - README install section lists both `-g` (all projects) and project-scope commands
 - LICENSE copyright holder is now "Taeyeon Yoon (rhino-ty)"
 
-[1.0.0]: https://github.com/rhino-ty/review-myblog-converter/compare/8483b2c...HEAD
+[1.1.0]: https://github.com/rhino-ty/review-myblog-converter/compare/v1.0.0...HEAD
+[1.0.0]: https://github.com/rhino-ty/review-myblog-converter/compare/8483b2c...v1.0.0
