@@ -4,11 +4,29 @@ All notable changes to this skill are documented here.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.2.0] - 2026-12-11
+
+### Changed
+
+- The tone that shipped as `ref/myblog-tone.md` was one person's voice (the repository author's). It is replaced by `ref/default-tone.md`, a neutral default tone with the same sections, so the skill no longer converts everyone's notes into the author's voice
+- Your own tone now lives outside the skill: `~/.config/review-myblog-converter/config.json` (or `$REVIEW_MYBLOG_HOME/config.json`) points `voice` at your tone file and, optionally, `samples` at posts you wrote. Reinstalling or updating the skill no longer overwrites it. Missing sections fall back to the default tone
+- `examples/kcd2-conversion-example.md` is rewritten in the default tone, from the same polymedia-review-skill note
+- The default post structure ends with a short "덧붙임" (afterword) instead of `+` / `++` postscripts; a tone file can still ask for `+` postscripts, and the `\+` escape note stays
+- Title option B is described without naming another blogger
+
+### Removed
+
+- The "this file is an example, ask the user to rewrite it" notice and the prompt it caused before every conversion when the file was left unchanged
+
+### Migration
+
+- If you had rewritten `ref/myblog-tone.md` in place, move that file somewhere outside the skill and point `voice` at it
+
 ## [1.1.0] - 2026-12-07
 
 ### Changed
 
-- `ref/myblog-tone.md` now owns every tone rule. SKILL.md no longer repeats the author's rules (em dash, italics, "결" limit, ㅈㄴ, `+` postscripts), so a rewritten tone file takes effect; where the tone file differs from the default title, structure or ending, the tone file wins
+- `ref/myblog-tone.md` now owns every tone rule. SKILL.md no longer repeats the author's rules (em dash, italics, "결" limit, mild profanity, `+` postscripts), so a rewritten tone file takes effect; where the tone file differs from the default title, structure or ending, the tone file wins
 - Step 3 maps the sections polymedia-review-skill notes have today (한 줄 요약, 총평, the per-medium analysis sections) and names both score scales (games 5D out of 5, other media 4D out of 10). "함께 X" handling is kept for older notes
 - The trigger description requires a note or memo to convert; blog posts written from scratch, including tech posts, are out of scope
 - The Naver section of the tone file says the editor does not parse markdown (copy from a rendered preview)

@@ -20,7 +20,7 @@ description: >
   한국어 외 언어로의 변환, SEO 목적의 대량 글 생성, 작품 정보 단독 조회.
 metadata:
   author: rhino-ty
-  version: "1.1.0"
+  version: "1.2.0"
 ---
 
 # Review-MyBlog-Converter
